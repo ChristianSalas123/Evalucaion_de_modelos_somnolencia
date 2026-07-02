@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+.venv311/
+env/
+venv/
+__pycache__/
+
+# Datasets
+CEW/
+fer2013/
+processed_dataset/
+train/
+
+# Checkpoints and models
+checkpoints/
+results/
+*.h5
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
